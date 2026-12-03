@@ -1,0 +1,92 @@
+{
+  "schema": 1,
+  "generated": "2026-12-03",
+  "repository": "graceluo107-ai/skill-ad-creative",
+  "skills": [
+    {
+      "folder": "ad-creative",
+      "name": "ad-creative",
+      "description": "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad creative,' 'generate headlines,' 'RSA headlines,' 'bulk ad copy,' 'creative testing,' 'write me some ads,' 'Facebook ad copy,' 'Google ad headlines,' 'LinkedIn ad text,' 'static ads,' 'ad templates,' 'iMessage ad,' 'ChatGPT ad,' 'creative strategy,' 'creative roadmap,' 'creative retro,' 'hook writing,' 'creative review page,' 'motion video ad,' 'faceless video ad,' 'UGC ad,' 'greenscreen ad,' 'TikTok/Reels ad format,' 'Meta ad format tier list,' or 'creative format taxonomy.' Use it to produce or iterate ad copy at scale. Copy avoids AI tells like 'it's not X, it's Y' reveals. For campaign strategy and targeting, see ads. For landing page copy, see copywriting. Test hypotheses must be falsifiable, naming the metric, the comparison, and the expected direction.",
+      "files": [
+        {
+          "path": "assets/creative-review-template.html",
+          "bytes": 26092,
+          "sha256": "0ca7cce4fa809235aee776606205925d8dc01bde8a8325e2af7197d86394d3b7"
+        },
+        {
+          "path": "evals/evals.json",
+          "bytes": 29078,
+          "sha256": "a688328a32f7ff3ffd975a2e4a31b5bc2a2c5dae86af0656f8b0ec61e9f8c916"
+        },
+        {
+          "path": "references/awareness-headlines.md",
+          "bytes": 6765,
+          "sha256": "0f9b2408e402ad03956ff84bf31e5c594371dd3e2974c5390c42af4e3c60ed4d"
+        },
+        {
+          "path": "references/creative-review-page.md",
+          "bytes": 9602,
+          "sha256": "03518911b1648bce12a3d579c5979b97442af50de24ff74809a43ba3395dcb3a"
+        },
+        {
+          "path": "references/creative-roadmap.md",
+          "bytes": 9010,
+          "sha256": "a0be737841d8a73f0cf02094c9ed1e3f7c050e1c6f867794b1fa8b64dbf3b50e"
+        },
+        {
+          "path": "references/generative-tools.md",
+          "bytes": 24215,
+          "sha256": "9c977cb5a0e5c841ebf98bc1fd531aa0fb1b949aef14093d4a0146f19606f7a5"
+        },
+        {
+          "path": "references/hook-system.md",
+          "bytes": 10030,
+          "sha256": "2967ecbf32423bbb70ca9587b0af8d257466c852106fe909f6447bbab9a18002"
+        },
+        {
+          "path": "references/imessage-video-ads.md",
+          "bytes": 19922,
+          "sha256": "99627f4a43f9ee8394be49c95bb865496037cf9901dfcdc1d1b0af9d86396aec"
+        },
+        {
+          "path": "references/meta-creative-formats.md",
+          "bytes": 10686,
+          "sha256": "09720c4550761365a8c93c8587fe629c87718dbb331677312d93e5b2faa9761f"
+        },
+        {
+          "path": "references/motion-video-ads.md",
+          "bytes": 11801,
+          "sha256": "c64e83199f0316e12e7811667f09a6475a34044c8eec2e3ba549faf9c33fc28c"
+        },
+        {
+          "path": "references/platform-specs.md",
+          "bytes": 6525,
+          "sha256": "de69753161071a8d3e4d244280562810a6c4d6ae2696c5a21940f983abd0aa8e"
+        },
+        {
+          "path": "references/short-form-video-specs.md",
+          "bytes": 19389,
+          "sha256": "1aa1cc498e350ed00ec4783b60d2eddee5bc98f25750761f6086742d0758f953"
+        },
+        {
+          "path": "references/static-ad-templates.md",
+          "bytes": 23710,
+          "sha256": "fc93d3f5fa6b3442cc1c6785eda05979da0d299c640d5f0a277033209d68e651"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 27027,
+          "sha256": "7af23285e4ac6df65f2f23e940279cdc9a70280a908a34214e86954ab7b0b000"
+        },
+        {
+          "path": "UPSTREAM-LICENSE.txt",
+          "bytes": 1069,
+          "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+        }
+      ],
+      "licenses": [
+        "UPSTREAM-LICENSE.txt"
+      ]
+    }
+  ]
+}
